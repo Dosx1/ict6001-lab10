@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dosymzhan Spabekov - IT Specialist Portfolio</title>
+  <meta name="description" content="Portfolio of Dosymzhan Spabekov, IT student: projects, skills and contact details. Open to internships and junior roles.">
+  <meta name="theme-color" content="#0b5cad">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://dosx1.github.io/ict6001-lab10/lab09/">
+
+  <!-- Open Graph (link preview in Telegram, WhatsApp, LinkedIn) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dosymzhan Spabekov - IT Specialist Portfolio">
+  <meta property="og:description" content="Projects, skills and contact details of an IT student looking for an internship or junior role.">
+  <meta property="og:url" content="https://dosx1.github.io/ict6001-lab10/lab09/">
+  <meta property="og:image" content="https://dosx1.github.io/ict6001-lab10/lab09/avatar.svg">
+  <meta property="og:image:alt" content="Initials DS on a blue background">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#top" aria-label="Dosymzhan Spabekov, home">DS</a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1 id="hero-title">Dosymzhan Spabekov - IT specialist</h1>
+          <p class="lead">I am an IT student who builds small, clean web projects and cares about security and accessibility. I am looking for an internship or a junior position.</p>
+          <p class="actions">
+            <a class="btn btn-primary" href="#contact">Contact me</a>
+            <a class="btn btn-secondary" href="#projects">View projects</a>
+          </p>
+        </div>
+        <img class="avatar" src="avatar.svg" width="320" height="320" alt="Portrait placeholder: initials DS on a blue background">
+      </div>
+    </section>
+
+    <section class="section alt" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <h2 id="about-title">About me</h2>
+        <p class="measure">I study information and communication technologies and practise by building real projects. I like clear structure, readable code and sites that work on every device. I want to grow in web development and information security.</p>
+        <ul class="chips" aria-label="Skills">
+          <li>HTML &amp; CSS</li>
+          <li>Git &amp; GitHub</li>
+          <li>Figma</li>
+          <li>Python (basics)</li>
+          <li>Cybersecurity basics</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <h2 id="projects-title">Projects</h2>
+        <ul class="cards">
+          <!-- TODO: replace each card with your real project: title, description, technologies, link -->
+          <li class="card">
+            <h3>Project 1: Personal portfolio</h3>
+            <p>This website: semantic HTML, adaptive layout, light and dark themes.</p>
+            <p class="tech">HTML, CSS, GitHub Pages</p>
+            <a href="https://github.com/Dosx1/ict6001-lab10/tree/main/lab09">Source code on GitHub<span class="visually-hidden"> (Project 1)</span></a>
+          </li>
+          <li class="card">
+            <h3>Project 2: Your project name</h3>
+            <p>One or two sentences: what problem it solves and what you did.</p>
+            <p class="tech">Technologies used</p>
+            <a href="https://github.com/Dosx1">Source code on GitHub<span class="visually-hidden"> (Project 2)</span></a>
+          </li>
+          <li class="card">
+            <h3>Project 3: Your project name</h3>
+            <p>One or two sentences: what problem it solves and what you did.</p>
+            <p class="tech">Technologies used</p>
+            <a href="https://github.com/Dosx1">Source code on GitHub<span class="visually-hidden"> (Project 3)</span></a>
+          </li>
+        </ul>
+        <p><a class="btn btn-secondary" href="https://github.com/Dosx1">All projects on GitHub</a></p>
+      </div>
+    </section>
+
+    <section class="section alt" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div>
+          <h2 id="contact-title">Contact</h2>
+          <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="form">
+            <p>
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required maxlength="80">
+            </p>
+            <p>
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required maxlength="120">
+            </p>
+            <p>
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required maxlength="1500"></textarea>
+            </p>
+            <!-- Honeypot: hidden from people, bots fill it in -->
+            <p class="hp" aria-hidden="true">
+              <label for="website">Leave this field empty</label>
+              <input id="website" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+            </p>
+            <p class="consent">
+              <input id="consent" name="consent" type="checkbox" required>
+              <label for="consent">I agree to the processing of my data as described below.</label>
+            </p>
+            <p><button class="btn btn-primary" type="submit">Send message</button></p>
+            <p class="note" id="privacy">Privacy notice: the form collects your name, email address and message only to reply to your enquiry. Data is sent over HTTPS, is not shared with third parties and is deleted after the conversation ends. To delete your data earlier, write to the email address on this page.</p>
+          </form>
+        </div>
+        <div>
+          <h2 class="h3">Other ways to reach me</h2>
+          <ul class="links">
+            <li><a href="mailto:aza.aaa000111@gmail.com">Email</a></li>
+            <li><a href="https://github.com/Dosx1">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/YOUR-PROFILE">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Dosymzhan Spabekov</p>
+      <p><a href="https://github.com/Dosx1">GitHub</a> &middot; <a href="#privacy">Privacy notice</a></p>
+    </div>
+  </footer>
+</body>
+</html>
